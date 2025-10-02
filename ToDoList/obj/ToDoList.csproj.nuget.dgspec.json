@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\UMFG\\2025\\Programacao III\\aula-01-09-2025\\ToDoList\\ToDoList.csproj": {}
+    "C:\\Users\\juliano.maciel\\Downloads\\aula-01-09-2025\\aula-01-09-2025\\ToDoList\\ToDoList.csproj": {}
   },
   "projects": {
-    "D:\\UMFG\\2025\\Programacao III\\aula-01-09-2025\\ToDoList\\ToDoList.csproj": {
+    "C:\\Users\\juliano.maciel\\Downloads\\aula-01-09-2025\\aula-01-09-2025\\ToDoList\\ToDoList.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\UMFG\\2025\\Programacao III\\aula-01-09-2025\\ToDoList\\ToDoList.csproj",
+        "projectUniqueName": "C:\\Users\\juliano.maciel\\Downloads\\aula-01-09-2025\\aula-01-09-2025\\ToDoList\\ToDoList.csproj",
         "projectName": "ToDoList",
-        "projectPath": "D:\\UMFG\\2025\\Programacao III\\aula-01-09-2025\\ToDoList\\ToDoList.csproj",
+        "projectPath": "C:\\Users\\juliano.maciel\\Downloads\\aula-01-09-2025\\aula-01-09-2025\\ToDoList\\ToDoList.csproj",
         "packagesPath": "C:\\Users\\juliano.maciel\\.nuget\\packages\\",
-        "outputPath": "D:\\UMFG\\2025\\Programacao III\\aula-01-09-2025\\ToDoList\\obj\\",
+        "outputPath": "C:\\Users\\juliano.maciel\\Downloads\\aula-01-09-2025\\aula-01-09-2025\\ToDoList\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

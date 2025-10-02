@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "aKyrM4xciKo=",
+  "dgSpecHash": "GcusZI1iHOo=",
   "success": true,
-  "projectFilePath": "D:\\UMFG\\2025\\Programacao III\\aula-01-09-2025\\ToDoList\\ToDoList.csproj",
+  "projectFilePath": "C:\\Users\\juliano.maciel\\Downloads\\aula-01-09-2025\\aula-01-09-2025\\ToDoList\\ToDoList.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\juliano.maciel\\.nuget\\packages\\bouncycastle.cryptography\\2.5.1\\bouncycastle.cryptography.2.5.1.nupkg.sha512",
     "C:\\Users\\juliano.maciel\\.nuget\\packages\\google.protobuf\\3.30.0\\google.protobuf.3.30.0.nupkg.sha512",

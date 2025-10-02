@@ -1,101 +1,108 @@
+using Microsoft.EntityFrameworkCore;
+using ToDoList.Context;
 using ToDoList.Entities;
 
 namespace ToDoList
 {
     public class Program
     {
+        private const string _connection = "Server=localhost;" +
+            "Port=3307;" +
+            "Database=umfg_todo_list;" +
+            "Uid=root;" +
+            "Pwd=root;";
+
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            builder.Services.AddAuthorization();
+            //faz a conexao entre o software e banco de dados
+            builder.Services.AddDbContext<MySqlContext>(options 
+                => options.UseMySQL(_connection));
 
             var app = builder.Build();
-
-            app.UseHttpsRedirection();
-            app.UseAuthorization();
 
             List<Todo> todos = new List<Todo>();
 
             // implementar CRUD
 
             //POST - Criar uma nova tarefa - equivalente ao Create
-            app.MapPost("/todos", (Todo todo) =>
+            app.MapPost("/todos", (Todo todo, MySqlContext context) =>
             {
                 if (todo == null)
                     return Results.BadRequest("Register null!");
 
-                todos.Add(todo);
+                context.Todos.Add(todo);
+                context.SaveChanges();
 
                 return Results.Ok(todo);
             });
 
             //GET - Consulta todas ou uma tarefa - equivalente ao Retrieve
-            app.MapGet("/todos", () =>
+            app.MapGet("/todos", (MySqlContext context) =>
             {
-                return Results.Ok(todos);
+                return Results.Ok(context.Todos.Where(x => x.IsActive).ToList());
             });
 
-            app.MapGet("/todos/{id}", (string id) =>
+            app.MapGet("/todos/{id}", (string id, MySqlContext context) =>
             {
                 Guid idConvertido = Guid.Parse(id);
 
-                foreach (Todo item in todos)
-                {
-                    if (item.Id == idConvertido)
-                        return Results.Ok(item);
-                }
+                /*
+                    o comando abaixo executa o seguinte script SQL na base de dados
+                    SELECT * FROM todos WHERE Id = idConvertido AND IsActive = true
+                 */
 
-                return Results.NotFound("Todo not found!");
+                Todo? todo = context.Todos
+                    .Where(x => x.Id == idConvertido && x.IsActive)
+                    .FirstOrDefault();
+
+                if (todo != null)
+                    return Results.Ok(todo);
+
+                return Results.NotFound("Todo not found for id " + id + "!");
             });
 
-            app.MapPut("/todos/{id}", (string id, Todo input) =>
+            //PUT - Altera uma tarefa - equivalente ao Update do SQL
+            app.MapPut("/todos/{id}", (string id, Todo input, MySqlContext context) =>
             {
-                Todo todoFind = null;
-                foreach (Todo item in todos)
-                {
-                    if (item.Id == Guid.Parse(id))
-                    {
-                        todoFind = item;
-                    }
-                }
+                Guid idConvertido = new Guid(id);
+                Todo? todo = context.Todos
+                    .Where(x => x.Id == idConvertido && x.IsActive)
+                    .FirstOrDefault();
 
-                //conceito de fail first vem do clean code
-                if (todoFind == null)
-                {
-                    return Results.NotFound("Registro para id " + id + " não encontrado!");
-                }
-                todos.Remove(todoFind);
+                if (todo == null)
+                    return Results.NotFound("Todo not found for id " + id + "!");
 
-                todoFind.Title = input.Title;
+                todo.Title = input.Title;
+                todo.IsActive = input.IsActive;
 
-                todos.Add(todoFind);
+                context.Todos.Update(todo);
+                context.SaveChanges();
 
-                return Results.Ok(todoFind);
+                return Results.Ok(todo);
             });
 
-            app.MapDelete("/todos/{id}", (string id) =>
+            //DELETE - Realiza a exclusao lógica (campo IsActive) do registro
+            //- equivalente ao Delete do SQL
+            app.MapDelete("/todos/{id}", (string id, MySqlContext context) =>
             {
-                Todo todoFind = null;
+                Guid idConvertido = new Guid(id);
+                Todo? todo = context.Todos
+                    .Where(x => x.Id == idConvertido && x.IsActive)
+                    .FirstOrDefault();
 
-                foreach (Todo item in todos)
-                {
-                    if (item.Id == Guid.Parse(id))
-                    {
-                        todoFind = item;
-                        break;
-                    }
-                }
+                if (todo == null)
+                    return Results.NotFound("Todo not found for id " + id + "!");
 
-                if (todoFind == null)
-                {
-                    return Results.NotFound("Registro para id " + id + "não encontrado!");
+                todo.IsActive = false;
 
-                }
+                context.Todos.Update(todo);
+                context.SaveChanges();
 
-                todos.Remove(todoFind);
                 return Results.NoContent();
             });
+
             app.Run();
         }
     }

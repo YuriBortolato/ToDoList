@@ -5,5 +5,11 @@
         public Guid Id { get; private set; } = Guid.NewGuid();
         public string Title { get; set; } = "";
         public bool IsActive { get; set; } = true;
+        public DateTime CreatAt { get; set; } = DateTime.Now;
+
+        //public Todo(string title)
+        //{
+        //    Title = title ?? throw new ArgumentNullException("title"); ;            
+        //}
     }
 }
