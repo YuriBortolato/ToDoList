@@ -1,18 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\juliano.maciel\\source\\repos\\ToDoList\\",
+  "WorkspaceRootPath": "C:\\Users\\Carlos\\Desktop\\ToDoList\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EF2BA81E-2D1D-4764-A474-4BF2B614FA10}|ToDoList\\ToDoList.csproj|c:\\users\\juliano.maciel\\source\\repos\\todolist\\todolist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EF2BA81E-2D1D-4764-A474-4BF2B614FA10}|ToDoList\\ToDoList.csproj|c:\\users\\carlos\\desktop\\todolist\\todolist\\context\\mysqlcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF2BA81E-2D1D-4764-A474-4BF2B614FA10}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\context\\mysqlcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF2BA81E-2D1D-4764-A474-4BF2B614FA10}|ToDoList\\ToDoList.csproj|c:\\users\\carlos\\desktop\\todolist\\todolist\\todolist.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EF2BA81E-2D1D-4764-A474-4BF2B614FA10}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\todolist.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF2BA81E-2D1D-4764-A474-4BF2B614FA10}|ToDoList\\ToDoList.csproj|c:\\users\\carlos\\desktop\\todolist\\todolist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EF2BA81E-2D1D-4764-A474-4BF2B614FA10}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EF2BA81E-2D1D-4764-A474-4BF2B614FA10}|ToDoList\\ToDoList.csproj|c:\\users\\juliano.maciel\\source\\repos\\todolist\\todolist\\entities\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EF2BA81E-2D1D-4764-A474-4BF2B614FA10}|ToDoList\\ToDoList.csproj|c:\\users\\carlos\\desktop\\todolist\\todolist\\entities\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EF2BA81E-2D1D-4764-A474-4BF2B614FA10}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\entities\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EF2BA81E-2D1D-4764-A474-4BF2B614FA10}|ToDoList\\ToDoList.csproj|c:\\users\\juliano.maciel\\source\\repos\\todolist\\todolist\\todolist.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{EF2BA81E-2D1D-4764-A474-4BF2B614FA10}|ToDoList\\ToDoList.csproj|solutionrelative:todolist\\todolist.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,23 +35,36 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "MySqlContext.cs",
+              "DocumentMoniker": "C:\\Users\\Carlos\\Desktop\\ToDoList\\ToDoList\\Context\\MySqlContext.cs",
+              "RelativeDocumentMoniker": "ToDoList\\Context\\MySqlContext.cs",
+              "ToolTip": "C:\\Users\\Carlos\\Desktop\\ToDoList\\ToDoList\\Context\\MySqlContext.cs",
+              "RelativeToolTip": "ToDoList\\Context\\MySqlContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T01:29:47.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\juliano.maciel\\source\\repos\\ToDoList\\ToDoList\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Carlos\\Desktop\\ToDoList\\ToDoList\\Program.cs",
               "RelativeDocumentMoniker": "ToDoList\\Program.cs",
-              "ToolTip": "C:\\Users\\juliano.maciel\\source\\repos\\ToDoList\\ToDoList\\Program.cs",
+              "ToolTip": "C:\\Users\\Carlos\\Desktop\\ToDoList\\ToDoList\\Program.cs",
               "RelativeToolTip": "ToDoList\\Program.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAcwC4AAAARAAAAAAAAAA==",
+              "ViewState": "AgIAACQAAAAAmpmZmZnpv1MAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-14T00:40:07.09Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Todo.cs",
-              "DocumentMoniker": "C:\\Users\\juliano.maciel\\source\\repos\\ToDoList\\ToDoList\\Entities\\Todo.cs",
+              "DocumentMoniker": "C:\\Users\\Carlos\\Desktop\\ToDoList\\ToDoList\\Entities\\Todo.cs",
               "RelativeDocumentMoniker": "ToDoList\\Entities\\Todo.cs",
-              "ToolTip": "C:\\Users\\juliano.maciel\\source\\repos\\ToDoList\\ToDoList\\Entities\\Todo.cs",
+              "ToolTip": "C:\\Users\\Carlos\\Desktop\\ToDoList\\ToDoList\\Entities\\Todo.cs",
               "RelativeToolTip": "ToDoList\\Entities\\Todo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -56,11 +73,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ToDoList",
-              "DocumentMoniker": "C:\\Users\\juliano.maciel\\source\\repos\\ToDoList\\ToDoList\\ToDoList.csproj",
+              "DocumentIndex": 1,
+              "Title": "ToDoList.csproj",
+              "DocumentMoniker": "C:\\Users\\Carlos\\Desktop\\ToDoList\\ToDoList\\ToDoList.csproj",
               "RelativeDocumentMoniker": "ToDoList\\ToDoList.csproj",
-              "ToolTip": "C:\\Users\\juliano.maciel\\source\\repos\\ToDoList\\ToDoList\\ToDoList.csproj",
+              "ToolTip": "C:\\Users\\Carlos\\Desktop\\ToDoList\\ToDoList\\ToDoList.csproj",
               "RelativeToolTip": "ToDoList\\ToDoList.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
