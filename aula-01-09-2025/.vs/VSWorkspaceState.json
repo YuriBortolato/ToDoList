@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\ToDoList",
+    "\\ToDoList\\bin",
+    "\\ToDoList\\bin\\Release",
+    "\\ToDoList\\bin\\Release\\net8.0",
+    "\\ToDoList\\obj",
+    "\\ToDoList\\obj\\Debug",
+    "\\ToDoList\\obj\\Release",
+    "\\ToDoList\\obj\\Release\\net8.0",
+    "\\ToDoList\\Properties"
+  ],
+  "SelectedNode": "\\ToDoList\\obj\\Debug",
+  "PreviewInSolutionExplorer": false
+}

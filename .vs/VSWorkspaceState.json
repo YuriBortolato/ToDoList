@@ -1,16 +1,8 @@
 {
   "ExpandedNodes": [
     "",
-    "\\ToDoList",
-    "\\ToDoList\\bin",
-    "\\ToDoList\\bin\\Release",
-    "\\ToDoList\\bin\\Release\\net8.0",
-    "\\ToDoList\\obj",
-    "\\ToDoList\\obj\\Debug",
-    "\\ToDoList\\obj\\Release",
-    "\\ToDoList\\obj\\Release\\net8.0",
-    "\\ToDoList\\Properties"
+    "\\aula-01-09-2025"
   ],
-  "SelectedNode": "\\ToDoList\\obj\\Debug",
+  "SelectedNode": "\\aula-01-09-2025\\ToDoList.sln",
   "PreviewInSolutionExplorer": false
 }
